@@ -4,7 +4,6 @@
 
 I enjoy making applications to solve practical problems, currently focused on **C#/.NET, and Microsoft Azure**. I have hands-on experience in web-dev, software-dev, and RDBs, and client-facing helpdesk support.
 
----
 ## Tech Stack
 
 **Languages & Frameworks**
