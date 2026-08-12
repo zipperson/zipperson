@@ -28,4 +28,5 @@ I enjoy making applications to solve practical problems, currently focused on **
 | [Automated Fertigation System](https://github.com/zipperson/Arduino_AFS_Project) | Arduino-based automation and sensor project|  Arduino, C++, IoT | ✅ Completed |
 | [Kitapp, Lost and Found App](https://github.com/zipperson/Lost-and-Found-App-using-Firebase-services) | Android application for managing lost and found items | Android, Firebase | ✅ Completed |
 | [Trash Diversion System](https://github.com/zipperson/Arduino_Floodcontrol_Project) | Arduino-based automation and sensor project | Arduino, C++, Bluetooth | 🔬 Research |
-| [Textfilter](https://github.com/zipperson/textfilter_web) | Arduino-based automation and sensor projects | Python, HTML, HuggingFace | 🔬 Research |
+| [Textfilter](https://github.com/zipperson/textfilter_web) | project for immersion | Python, HTML, HuggingFace | 🔬 Research |
+| [Catapult](https://github.com/zipperson/Catapult_APP) | arduino project with unifnished app | arduino, C++, js | unfinished |
