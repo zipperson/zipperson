@@ -76,6 +76,43 @@ A lost-and-found app where users post items as lost or found. It uses a Firebase
 
 ---
 
+<!-- SNAKES:START -->
+## 🎲 Snakes & Ladders
+
+Everyone shares this board. Click the link, submit the prefilled issue, and a GitHub Action rolls the dice for you and updates this page.
+
+### [🎲 Roll the dice](https://github.com/zipperson/zipperson/issues/new?title=snakes%3A%20roll&body=Just%20click%20'Submit%20new%20issue'%20to%20roll%20the%20dice.)
+
+| | | | | | | | | | |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 🏆 100 | 🐍 99→78 | 98 | 97 | 96 | 🐍 95→75 | 94 | 🐍 93→73 | 92 | 91 |
+| 81 | 82 | 83 | 84 | 85 | 86 | 🐍 87→24 | 88 | 89 | 90 |
+| 80 | 79 | 78 | 77 | 76 | 75 | 74 | 73 | 72 | 🪜 71→91 |
+| 61 | 🐍 62→19 | 🪜 63→81 | 🐍 64→60 | 65 | 66 | 67 | 68 | 69 | 70 |
+| 60 | 59 | 58 | 57 | 56 | 55 | 🐍 54→34 | 53 | 52 | 🪜 51→67 |
+| 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 |
+| 🪜 40→59 | 39 | 38 | 37 | 36 | 35 | 34 | 33 | 32 | 31 |
+| 21 | 22 | 23 | 24 | 25 | 26 | 27 | 🪜 28→84 | 29 | 30 |
+| 🪜 20→38 | 19 | 18 | 🐍 17→7 | 16 | 15 | 14 | 13 | 12 | 11 |
+| 1 | 2 | 3 | 🪜 4→14 | 5 | 6 | 7 | 8 | 🪜 9→31 | 10 |
+
+♟️ = a player is here, 🪜 = ladder, 🐍 = snake. Reach 100 with an exact roll to win.
+
+**Players**
+
+- No one is playing yet. Be the first!
+
+**Recent moves**
+
+- None yet
+
+**Winners**
+
+- None yet
+<!-- SNAKES:END -->
+
+---
+
 ## 📬 Contact
 Open an issue on any repo, or reach out through GitHub.
 
