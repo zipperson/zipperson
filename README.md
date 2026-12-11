@@ -93,17 +93,18 @@ Everyone shares this board. Click the link, submit the prefilled issue, and a Gi
 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 |
 | 🪜 40→59 | 39 | 38 | 37 | 36 | 35 | 34 | 33 | 32 | 31 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 🪜 28→84 | 29 | 30 |
-| 🪜 20→38 | 19 | 18 | 🐍 17→7 | 16 | 15 | 14 | 13 | 12 | 11 |
-| 1 | 2 | 3 | 🪜 4→14 | 5 | 6 ♟️ | 7 | 8 | 🪜 9→31 | 10 |
+| 🪜 20→38 | 19 | 18 | 🐍 17→7 | 16 | 15 | 14 | 13 | 12 | 11 ♟️ |
+| 1 | 2 | 3 | 🪜 4→14 | 5 | 6 | 7 | 8 | 🪜 9→31 | 10 |
 
 ♟️ = a player is here, 🪜 = ladder, 🐍 = snake. Reach 100 with an exact roll to win.
 
 **Players**
 
-- [@zipperson](https://github.com/zipperson): square 6
+- [@zipperson](https://github.com/zipperson): square 11
 
 **Recent moves**
 
+- @zipperson rolled a 5, moved 6 -> 11
 - @zipperson rolled a 6, moved 0 -> 6
 
 **Winners**
