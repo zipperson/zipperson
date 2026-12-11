@@ -1,5 +1,9 @@
 {
-  "players": {},
-  "recent": [],
+  "players": {
+    "zipperson": 6
+  },
+  "recent": [
+    "@zipperson rolled a 6, moved 0 -> 6"
+  ],
   "wins": {}
 }
